@@ -25,5 +25,5 @@ The JSON response is:
 }
 ```
 
-This Android API will load additional values into the data payload, the above is an example of a rather minimal call.
+This Android API will load additional values into the data payload, the above is an example of a rather minimal call.  The additional values added to the payload will not appear in the JSON response.
 
