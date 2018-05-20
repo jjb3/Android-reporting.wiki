@@ -1,5 +1,4 @@
-I have set up a location device in the db, it has `imei=1001` and I associated it with a Bus named `test` with `bus_id=68`.
-The `auth_token=NYj1iSTYowyoy18Vv1cFpdJC`.
+I have set up a location device in the db for our Simulation Transit System. The device has `imei=1001` and I associated it with a Bus named `test` with `bus_id=68`.   The `auth_token=NYj1iSTYowyoy18Vv1cFpdJC` for our Simulation System.
 
 An example curl command to post a geolocation for this device is:
 
