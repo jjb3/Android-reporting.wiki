@@ -27,7 +27,7 @@ If beacons are from September - 2017 or older the following steps are mandatory.
 
 Note: It is possible to add attachments to several beacons at once. For example, adding the key "Institution" value pair for all the beacons that will be installed at that institution.
 
-# Done! now they will be able to be identified in the Reporter App.
+# Done! Beacons can be recognized in the Reporter App.
 
  
 
