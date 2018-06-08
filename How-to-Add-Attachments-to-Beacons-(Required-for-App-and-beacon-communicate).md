@@ -17,7 +17,7 @@ If beacons are from September - 2017 or older the following steps are mandatory.
 
 # 3. Adding Attachments to Beacons
 
-1. Go to cloud.estimote.com and select the beacon you want to add an attachment and click **"Edit"**.
+1. Go to [cloud.estimote.com](https://cloud.estimote.com/) and select the beacon you want to add an attachment and click **"Edit"**.
 2. A mandatory attachment for each beacon is to have the following key value pairs
   * Key - **"Institution"** Value "Name of the institution"
   * Key - **"Bus Stop"** Value "Name of Bus Stop"
