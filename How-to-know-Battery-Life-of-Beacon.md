@@ -4,7 +4,7 @@ There are two ways of checking the battery life of a beacon.
 
 ## 1. Get the estimote app with your user
 
-![]((https://user-images.githubusercontent.com/4998139/41880691-1fb08246-78a5-11e8-9ae1-2a9a64ea2a3a.png)
+![](https://user-images.githubusercontent.com/4998139/41880691-1fb08246-78a5-11e8-9ae1-2a9a64ea2a3a.png)
 
 ## 2. Click configuration.
 
@@ -16,7 +16,7 @@ Then, log in with your username and password.
 
 ## 3. Click on the beacon you want to check the battery life on the radar.
 
-![](https://user-images.githubusercontent.com/4998139/41880790-a096c564-78a5-11e8-83d0-09c5f30d9352.png)
+![](https://user-images.githubusercontent.com/4998139/41880952-76d05578-78a6-11e8-954c-716453951f85.png)
 
 ## 4. Under "**Device**" tab, scroll down and you will be able to see "**Remaining Battery Life**".
 
