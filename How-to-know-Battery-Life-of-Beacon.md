@@ -3,7 +3,8 @@
 ***
 
 
-# 1. Use Estimote App to check battery life. I believe that this is the most accurate way to check the battery life because the beacon communicates directly with your device.
+# 1. Use Estimote App to check battery life.
+I believe that this is the most accurate way to check the battery life because the beacon communicates directly with your device.
 
 ## 1. Get the estimote app with your user
 
