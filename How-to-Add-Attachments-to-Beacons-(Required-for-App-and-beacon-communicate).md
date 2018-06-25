@@ -6,6 +6,9 @@ Detailed information on how to add attachments can be found in the following web
 # 1. Create an [Estimote Account](https://cloud.estimote.com/#/signup)
 * Use the same email address you used when purchasing the beacons. If somebody else bought the beacons for you, ask the person who bought them to transfer the beacons to your account (email address)
 
+* Once you've created your account, log in to your user account.
+![](https://user-images.githubusercontent.com/4998139/41878319-3ab9ceb8-789a-11e8-8120-0884fa755cc6.png)
+
 # 2. Configuring Beacons
 
 If beacons are from September - 2017 or older the following steps are mandatory. However, I recommend to do this step for all beacons to be sure that they will work. 
