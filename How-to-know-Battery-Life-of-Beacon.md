@@ -1,4 +1,7 @@
-There are two ways of checking the battery life of a beacon. 
+**There are two ways of checking the battery life of a beacon.** 
+
+***
+
 
 # Use Estimote App to check battery life. I believe that this is the most accurate way to check the battery life because the beacon communicates directly with your device.
 
