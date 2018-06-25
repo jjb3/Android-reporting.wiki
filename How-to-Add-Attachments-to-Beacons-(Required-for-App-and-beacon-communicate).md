@@ -28,11 +28,11 @@ If beacons are from September - 2017 or older the following steps are mandatory.
 
 ![](https://user-images.githubusercontent.com/4998139/41879679-475a853a-78a0-11e8-8d02-27ad9892138f.png)
 
-*** Note**: if Access mode is in "Development" you can edit beacon settings without being logged in. However, you need to change this into "Deployed and Protected" for it to be modifiable only by the owner and prevent unauthorized users to change beacon settings.
+**NOTE**: if Access mode is in "Development" you can edit beacon settings without being logged in. However, you need to change this into "Deployed and Protected" for it to be modifiable only by the owner and prevent unauthorized users to change beacon settings.
 
 ![](https://user-images.githubusercontent.com/4998139/41880086-f36d4b22-78a1-11e8-9ed8-3aebb8cd8273.png)
 
-5. Click "Broadcasting and click on "Estimote Monitoring". If off, flip the switch and estimote monitoring is enabled! 
+5. Click "Broadcasting and click on "Estimote Monitoring". If off, flip the switch and estimote monitoring is enabled! Now beacon will broadcast any previously configured attachments.
 ![](https://user-images.githubusercontent.com/4998139/41879886-204c1886-78a1-11e8-8ff1-b28c5e05b821.png)
 
 # 3. Adding Attachments to Beacons
