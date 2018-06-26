@@ -6,7 +6,7 @@
 
 # 3. Under "Device" Tab, you can change the name of the beacon and click save to apply the changes.
 
-![](https://user-images.githubusercontent.com/4998139/41883398-15d83098-78b4-11e8-80ae-64682cd4bbfc.png)
+![](https://user-images.githubusercontent.com/4998139/41883525-a32b65b4-78b4-11e8-88f5-499fb93216c4.png)
 
 Note: Additionally, you can also make any other changes to the settings to the beacon from this same page.
 
