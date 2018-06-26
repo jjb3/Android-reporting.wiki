@@ -1,10 +1,10 @@
-# 1. To change the name of your beacons, [log in](https://cloud.estimote.com/#/) to your estimote cloud account. 
+## 1. To change the name of your beacons, [log in](https://cloud.estimote.com/#/) to your estimote cloud account. 
 
-# 2. Once logged in, select the beacon you want to change name and click settings.
+## 2. Once logged in, select the beacon you want to change name and click settings.
 
 ![](https://user-images.githubusercontent.com/4998139/41882381-3838cd06-78ae-11e8-88c4-68434e08e322.png)
 
-# 3. Under "Device" Tab, you can change the name of the beacon and click save to apply the changes.
+## 3. Under "Device" Tab, you can change the name of the beacon and click save to apply the changes.
 
 ![](https://user-images.githubusercontent.com/4998139/41883525-a32b65b4-78b4-11e8-88f5-499fb93216c4.png)
 
