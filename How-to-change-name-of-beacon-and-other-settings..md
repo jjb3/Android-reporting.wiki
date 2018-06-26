@@ -14,6 +14,6 @@ Note: Additionally, you can also make any other changes to the settings to the b
 
 Changes to names, tags, and GPS location will be applied immediately. Any other changes will be marked as pending until they’re propagated to beacons via the Estimote app or an app using the Estimote Fleet Management API. 
 
-Additional information on how changes are propagated are explained in details and with images on the following link.
-[link](https://community.estimote.com/hc/en-us/articles/203950176-Can-I-access-beacon-settings-remotely-)
+Additional information on how changes are propagated are explained in details and with images on the following 
+[link](https://community.estimote.com/hc/en-us/articles/203950176-Can-I-access-beacon-settings-remotely-).
 
