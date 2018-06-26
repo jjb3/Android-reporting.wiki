@@ -21,15 +21,17 @@ Select the beacon you want to add the attachment and click edit.
 ![](https://user-images.githubusercontent.com/4998139/41882381-3838cd06-78ae-11e8-88c4-68434e08e322.png)
 
 # 3. Click on "**Beacon Attachment**" tab. 
-From here, you will be able to add attachments. A mandatory attachment for each beacon is to have the following key value pairs
+From here, you will be able to add attachments. **Mandatory attachment** for each beacon is to have the following key value pairs
   * Key - **"Institution"** Value - "Name of the institution"
   * Key - **"Bus Stop"** Value - "Name of Bus Stop"
 
 Additional attachments can be added, but they are not required for the app to work properly. Once done, click save.
 
+![](https://user-images.githubusercontent.com/4998139/41882637-a84e6bf4-78af-11e8-82f0-5b0fa7872926.png)
+
 **Note**: It is possible to add attachments to several beacons at once. For example, adding the key "Institution" value pair for all the beacons that will be installed at that institution.
 
-# Done! Beacons can be recognized in the Reporter App.
+# Done! Click save and beacons can be recognized in the Reporter App.
 
  
 
