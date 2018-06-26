@@ -29,11 +29,17 @@ Additional attachments can be added, but they are not required for the app to wo
 
 ![](https://user-images.githubusercontent.com/4998139/41882637-a84e6bf4-78af-11e8-82f0-5b0fa7872926.png)
 
-**Note**: It is possible to add attachments to several beacons at once. For example, adding the key "Institution" value pair for all the beacons that will be installed at that institution.
-
 # Done! Click save and beacons can be recognized in the Reporter App.
 
- 
+**Note**: It is possible to add attachments to several beacons at once. For example, adding the key "Institution" value pair for all the beacons that will be installed at that institution by selecting all beacons and click settings.
+
+## 1. Select all beacons and click "Edit"
+
+![](https://user-images.githubusercontent.com/4998139/41882769-50b16fb2-78b0-11e8-95cb-8233d6656477.png)
+
+## 2. A warning will show up while adding the attachment that the best will be done to match requested settings/
+
+![](https://user-images.githubusercontent.com/4998139/41882917-3f2d3676-78b1-11e8-9ec9-c04d5c0c6acf.png)
 
 
 
