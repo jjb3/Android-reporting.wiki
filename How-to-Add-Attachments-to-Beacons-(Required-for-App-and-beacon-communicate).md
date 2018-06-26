@@ -18,20 +18,16 @@ Detailed information on how to add attachments can be found in the following web
 # 2. Select beacon you want to add attachment.
 Select the beacon you want to add the attachment and click edit.
 
-![](https://user-images.githubusercontent.com/4998139/41882319-e97dc8b0-78ad-11e8-92c6-e9587997d3a1.png)
+![](https://user-images.githubusercontent.com/4998139/41882381-3838cd06-78ae-11e8-88c4-68434e08e322.png)
 
-
-# 3. Adding Attachments to Beacons
-
-1. Go to [cloud.estimote.com](https://cloud.estimote.com/) and select the beacon you want to add an attachment and click **"Edit"**.
-2. A mandatory attachment for each beacon is to have the following key value pairs
+# 3. Click on "**Beacon Attachment**" tab. 
+From here, you will be able to add attachments. A mandatory attachment for each beacon is to have the following key value pairs
   * Key - **"Institution"** Value - "Name of the institution"
   * Key - **"Bus Stop"** Value - "Name of Bus Stop"
 
-3. Additional attachments can be added, but they are not required for the app to work properly.
-4. Once done, click save.
+Additional attachments can be added, but they are not required for the app to work properly. Once done, click save.
 
-Note: It is possible to add attachments to several beacons at once. For example, adding the key "Institution" value pair for all the beacons that will be installed at that institution.
+**Note**: It is possible to add attachments to several beacons at once. For example, adding the key "Institution" value pair for all the beacons that will be installed at that institution.
 
 # Done! Beacons can be recognized in the Reporter App.
 
