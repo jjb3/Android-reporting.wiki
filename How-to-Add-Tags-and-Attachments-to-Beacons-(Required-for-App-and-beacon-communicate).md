@@ -6,7 +6,7 @@ Detailed information on how to add attachments can be found in the following web
 # How to add tag to beacon
 The tag name has to match exactly the ones that are hardcoded on the application. Tags in this context stands for the type of beacons you want to track. Specifically the tag is to know in which institution the beacon belongs to. For example, The app tracks beacons from three different institutions.
 
-![](https://user-images.githubusercontent.com/4998139/42353692-d2d08616-8087-11e8-80a1-3cdff7b5e7f2.png)
+![](https://user-images.githubusercontent.com/4998139/42353767-3a26b9d4-8088-11e8-9448-fe60c93c93d9.png)
 
 
 ## 1. Create an [Estimote Account](https://cloud.estimote.com/#/signup)
