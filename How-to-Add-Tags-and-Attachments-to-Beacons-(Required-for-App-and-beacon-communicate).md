@@ -1,5 +1,5 @@
 # Overview
-Attachments of beacons are read using Estimote Proximity SDK in the Android application. To add attachment to beacons the following steps are required. 
+Attachments and tags of beacons are read using Estimote Proximity SDK in the Android application. To add attachment and tags to beacons the following steps are required. 
 
 Detailed information on how to add attachments can be found in the following website: https://developer.estimote.com/proximity/android-tutorial/#prerequisites. However, I this wiki page I will skip the android integration, I will cover just the configuring the beacons and adding attachments to the beacons.
 
@@ -17,7 +17,7 @@ Detailed information on how to add attachments can be found in the following web
 # 2. Select beacon you want to add a tag.
 Select the beacon you want to add a tag. A tag in this context will be the institution in which the beacon will be located. **Note: The name of the tag has to match exactly the ones found on the application or when the application in the future will download from the server**
 
-https://user-images.githubusercontent.com/4998139/42353285-33e65ece-8085-11e8-9810-28b69a6fca46.png
+![](https://user-images.githubusercontent.com/4998139/42353285-33e65ece-8085-11e8-9810-28b69a6fca46.png)
 
 Click save and done. You've added a tag to the beacon.
 
