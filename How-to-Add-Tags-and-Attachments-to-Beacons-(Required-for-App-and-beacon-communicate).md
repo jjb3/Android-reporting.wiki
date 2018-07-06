@@ -14,13 +14,23 @@ Detailed information on how to add attachments can be found in the following web
 
 ![](https://user-images.githubusercontent.com/4998139/41881629-08607ede-78aa-11e8-88e5-22f6e2f12f1b.png)
 
+# 2. Select beacon you want to add a tag.
+Select the beacon you want to add a tag. A tag in this context will be the institution in which the beacon will be located. **Note: The name of the tag has to match exactly the ones found on the application or when the application in the future will download from the server**
 
-# 2. Select beacon you want to add attachment.
+https://user-images.githubusercontent.com/4998139/42353285-33e65ece-8085-11e8-9810-28b69a6fca46.png
+
+Click save and done. You've added a tag to the beacon.
+
+***
+# How to add attachments to the beacons.
+Once logged in like step 1. and 2. on how to add a tag to the beacons, follow the next steps.
+
+# 1. Select beacon you want to add attachment.
 Select the beacon you want to add the attachment and click edit.
 
 ![](https://user-images.githubusercontent.com/4998139/41882381-3838cd06-78ae-11e8-88c4-68434e08e322.png)
 
-# 3. Click on "**Beacon Attachment**" tab. 
+# 2. Click on "**Beacon Attachment**" tab. 
 From here, you will be able to add attachments. **Mandatory attachment** for each beacon is to have the following key value pairs
   * Key - **"Institution"** Value - "Name of the institution"
   * Key - **"Bus Stop"** Value - "Name of Bus Stop"
