@@ -21,7 +21,11 @@ The tag name has to match exactly the ones that are hardcoded on the application
 ![](https://user-images.githubusercontent.com/4998139/41881629-08607ede-78aa-11e8-88e5-22f6e2f12f1b.png)
 
 ## 2. Select beacon you want to add a tag.
-Select the beacon you want to add a tag. A tag in this context will be the institution in which the beacon will be located. **Note: The name of the tag has to match exactly the ones found on the application or when the application in the future will download from the server**
+Select the beacon you want to add a tag. A tag in this context will be the institution in which the beacon will be located. 
+
+![](https://user-images.githubusercontent.com/4998139/42353985-67e6d31c-8089-11e8-9efb-06280cad5c64.png)
+
+**Note: The name of the tag has to match exactly the ones found on the application or when the application in the future will download from the server**
 
 ![](https://user-images.githubusercontent.com/4998139/42353285-33e65ece-8085-11e8-9810-28b69a6fca46.png)
 
