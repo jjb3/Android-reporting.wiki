@@ -24,7 +24,7 @@ The actual data of the following fields will not be sent if the "Accelerometer D
 
 The actual data of the following fields will not be sent if the "Beacon Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-nearest_beacon_id : The nearest beacon id. Return empty string if no beacon is detected.
+beacon_ids : Array of id's of all detectable beacons that match the specification string. Return an empty array if no such beacons are detected.
 
 ### Environmental Data
 
@@ -79,8 +79,6 @@ Example json file:
 	"acceleration_x":"-0.014365210197865963",
 	"acceleration_y":"-0.5074211359024048",
 	"acceleration_z":"0.032022446393966675",
-	"distance_summation":"1.9460336011490194",
-	"jostle_index":"0.02",
 	"nearest_beacon_id":"b9407f30-f5f8-466e-aff9-25556b57fe6d:584:62780",
 	"pressure":"-1.0",
 	"temperature":"-1.0",
@@ -92,8 +90,5 @@ Example json file:
 	"power_level":"1.0",
 	"external_power":"2",
 	"networking_state":"1",
-	"at_bus_stop":"false",
-    "halt": "false"
-    "trip_id": "1486923052720"
 }
 ```
