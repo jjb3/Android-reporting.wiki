@@ -1,76 +1,73 @@
-## Location Data
+### Location Data
 
 The actual data of the following fields will not be sent if the "Location Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-latitude : The latitude of the device's GPS location.
+* **latitude** : The latitude of the device's GPS location.
 
-longitude : The longitude of the device's GPS location.
+* **longitude** : The longitude of the device's GPS location.
 
-gps_speed : The GPS speed of the device. If the device is not moving, the speed will be 0.0. Note that the GPS speed becomes inaccurate if the device is moving at very low speed. The number is in meters/second over ground.
+* **gps_speed** : The GPS speed of the device. If the device is not moving, the speed will be 0.0. Note that the GPS speed becomes inaccurate if the device is moving at very low speed. The number is in meters/second over ground.
 
-heading : Heading is a number in the range (0.0, 360.0] in degrees. It is the angle between the device and true North. If the accuracy is low or the heading cannot be determined, `NULL` is returned.
+* **heading** : Heading is a number in the range (0.0, 360.0] in degrees. It is the angle between the device and true North. If the accuracy is low or the heading cannot be determined, `NULL` is returned.
 
-Accelerometer Data
+### Accelerometer Data
 
 The actual data of the following fields will not be sent if the "Accelerometer Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string. The motion sensor type used is `TYPE_LINEAR_ACCELERATION`, meaning gravity is excluded.
 
-acceleration_x : Acceleration minus Gx on the x-axis in SI units (m/s^2)
+* **acceleration_x** : Acceleration minus Gx on the x-axis in SI units (m/s^2)
 
-acceleration_y : Acceleration minus Gx on the y-axis in SI units (m/s^2)
+* **acceleration_y** : Acceleration minus Gx on the y-axis in SI units (m/s^2)
 
-acceleration_z : Acceleration minus Gx on the z-axis in SI units (m/s^2)
+* **acceleration_z** : Acceleration minus Gx on the z-axis in SI units (m/s^2)
 
-distance_summation : The summation of the distance between previous data points and the origin.
-
-jostle_index : The jostle index is the volume of the tetrahedron constructed based on last four data points.
-
-Beacon Data
+### Beacon Data
 
 The actual data of the following fields will not be sent if the "Beacon Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
 nearest_beacon_id : The nearest beacon id. Return empty string if no beacon is detected.
-Environmental Data
+
+### Environmental Data
 
 The actual data of the following fields will not be sent if the "Environmental Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-pressure : A number represents ambient air pressure in hPa. If the device does not have the pressure sensor, "-1.0" is sent.
+* **pressure** : A number represents ambient air pressure in hPa. If the device does not have the pressure sensor, "-1.0" is sent.
 
-temperature : A number represents ambient air temperature in °C. If the device does not have the temperature sensor, "-1.0" is sent.
+* **temperature** : A number represents ambient air temperature in °C. If the device does not have the temperature sensor, "-1.0" is sent.
 
-illuminance : A number represents illuminance in lx. If the device does not have the light sensor, "-1.0" is sent.
+* **illuminance** : A number represents illuminance in lx. If the device does not have the light sensor, "-1.0" is sent.
 
-MAC address
+### MAC address
 
 The actual data of the following fields will not be sent if the "MAC address checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-mac_address : The mac address of the device. "02:00:00:00:00:00" is sent if the mac address lookup failed.
+* **mac_address** : The mac address of the device. "02:00:00:00:00:00" is sent if the mac address lookup failed.
 
-Device ID
+### Device ID
 
 The actual data of the following fields will not be sent if the "Device ID checkbox in the app setting is unchecked", instead Const.DISABLE_UPLOAD will be sent to the server. For now Const.DISABLE_UPLOAD is defined as empty string.
 
-device_id: A unique id used to identify the device. For android device, the device_id is ANDROID_ID
+* **device_id**: A unique id used to identify the device. For android device, the device_id is ANDROID_ID
 
-IMEI
+### IMEI
 
 The actual data of the following fields will not be sent if the "IMEI checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-imei : The imei of the device. Empty string is sent if it is not applicable.
+* **imei** : The imei of the device. Empty string is sent if it is not applicable.
 
-Power Status
+### Power Status
 
 The actual data of the following fields will not be sent if the "Power Status checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-power_level : A number in range (0.0, 1.0]. 1.0 means the power level of the device is at 100% at the time.
+* **power_level** : A number in range (0.0, 1.0]. 1.0 means the power level of the device is at 100% at the time.
 external_power : The value might be 0, 1 or 2. 0 means the device is not charging at the time; 1 means the device is charging via USB; 2 means the device is charging using AC adapter.
 
-Networking Status
+### Networking Status
 
 The actual data of the following fields will not be sent if the "Networking Status checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-networking_state : the value might be 0 , 1 or 2. 0 means the device is not connected to internet at the time (which will never be sent to the server); 1 means the device is connected to internet via wifi connection; 2 means the device is connected to internet using cellar data.
+* **networking_state** : the value might be 0 , 1 or 2. 0 means the device is not connected to internet at the time (which will never be sent to the server); 1 means the device is connected to internet via wifi connection; 2 means the device is connected to internet using cellar data.
 
-timestamp : The time stamp is generated when the data is sent. The time stamp is in the form of "xx-xx-xxxx xx:xx:xx".
+### timestamp : The time stamp is generated when the data is sent. The time stamp is in the form of "xx-xx-xxxx xx:xx:xx".
 
 Example json file:
 ```
