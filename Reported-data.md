@@ -1,3 +1,11 @@
+### Version
+
+* **version** : The number of the version of the API offered by the server
+
+### Authorization
+
+* **authorization_token** : The authorization token that was provided to the user. This will be saved by the program and used to authorize communication with the server.
+
 ### Location Data
 
 The actual data of the following fields will not be sent if the "Location Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
@@ -72,6 +80,8 @@ The actual data of the following fields will not be sent if the "Networking Stat
 Example json file:
 ```
 {
+        "version":"1",
+        "authorization":"jadsfjoiu342lk3409ulkfo8u43987uiouhfpq2943rnf",
 	"latitude":"33.81473255773138",
 	"longitude":"-84.42378156225858",
 	"gps_speed":"0.2",
@@ -79,16 +89,18 @@ Example json file:
 	"acceleration_x":"-0.014365210197865963",
 	"acceleration_y":"-0.5074211359024048",
 	"acceleration_z":"0.032022446393966675",
-	"nearest_beacon_id":"b9407f30-f5f8-466e-aff9-25556b57fe6d:584:62780",
+	"beacon_ids": [
+                        "b9407f30-f5f8-466e-aff9-25556b57fe6d:584:62780",
+                      ],
 	"pressure":"-1.0",
 	"temperature":"-1.0",
 	"illuminance":"1413.469970703125",
-	"timestamp":"06-01-2017 01:07:51",
 	"mac_address":"0:4:4b:57:16:5d",
 	"device_id":"1b719a53fbf2d7f3",
 	"imei":"",
 	"power_level":"1.0",
 	"external_power":"2",
 	"networking_state":"1",
+	"timestamp":"06-01-2017 01:07:51"
 }
 ```
