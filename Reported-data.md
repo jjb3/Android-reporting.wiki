@@ -92,6 +92,7 @@ Example json file:
 	"lng":"-84.42378156225858",
 	"speed":"0.2",
 	"heading":"10.389",
+        "accuracy":"5",
 	"acceleration_x":"-0.014365210197865963",
 	"acceleration_y":"-0.5074211359024048",
 	"acceleration_z":"0.032022446393966675",
