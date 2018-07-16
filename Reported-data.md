@@ -1,22 +1,29 @@
+## Authorization
+
+* **auth_token** : The authorization token that was provided to the user. This will be included in the HTTP header and not part of the data packet. It will be used to authorize communication with the server.
+
+
+## Data packet
+
+The data packet will be in `json` format with some subset of the following fields (depending on what the user has selected).
+
 ### Version
 
 * **version** : The number of the version of the API offered by the server
-
-### Authorization
-
-* **authorization_token** : The authorization token that was provided to the user. This will be saved by the program and used to authorize communication with the server.
 
 ### Location Data
 
 The actual data of the following fields will not be sent if the "Location Data checkbox in the app setting is unchecked", instead `Const.DISABLE_UPLOAD` will be sent to the server. For now `Const.DISABLE_UPLOAD` is defined as empty string.
 
-* **latitude** : The latitude of the device's GPS location.
+* **lat** : The latitude of the device's GPS location.
 
-* **longitude** : The longitude of the device's GPS location.
+* **lng** : The longitude of the device's GPS location.
 
-* **gps_speed** : The GPS speed of the device. If the device is not moving, the speed will be 0.0. Note that the GPS speed becomes inaccurate if the device is moving at very low speed. The number is in meters/second over ground.
+* **speed** : The GPS speed of the device. If the device is not moving, the speed will be 0.0. Note that the GPS speed becomes inaccurate if the device is moving at very low speed. The number is in meters/second over ground.
 
-* **heading** : Heading is a number in the range (0.0, 360.0] in degrees. It is the angle between the device and true North. If the accuracy is low or the heading cannot be determined, `NULL` is returned.
+* **heading** : Heading is a number in the range (0.0, 360.0] in degrees. It is the angle between the device and true North. This may return `NULL` if the heading cannot be determined, which can happen at low speeds.
+
+* **accuracy** : An integer giving the number of meters within which there is a 50% chance of including the actual location. If this is not available, return `NULL`.
 
 ### Accelerometer Data
 
@@ -81,10 +88,9 @@ Example json file:
 ```
 {
         "version":"1",
-        "authorization":"jadsfjoiu342lk3409ulkfo8u43987uiouhfpq2943rnf",
-	"latitude":"33.81473255773138",
-	"longitude":"-84.42378156225858",
-	"gps_speed":"0.2",
+	"lat":"33.81473255773138",
+	"lng":"-84.42378156225858",
+	"speed":"0.2",
 	"heading":"10.389",
 	"acceleration_x":"-0.014365210197865963",
 	"acceleration_y":"-0.5074211359024048",
